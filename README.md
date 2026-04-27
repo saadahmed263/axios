@@ -28,3 +28,24 @@ To spin up the AXIOS engine on your local machine:
    ```bash
    git clone [https://github.com/your-username/axios-engine.git](https://github.com/your-username/axios-engine.git)
    cd axios-engine
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+3. **Fuel the engine:**
+   Create a `.env.local` file in the root directory and add a verified Google API key. *(Note: The free tier requires a billing account attached to your Google Cloud project to bypass the `limit: 0` restriction).*
+   ```env
+   GEMINI_API_KEY=your_actual_api_key_here
+   ```
+
+4. **Start the factory floor:**
+   ```bash
+   npm run dev
+   ```
+   Navigate to `http://localhost:3000` to access the interface.
+
+---
+*Built for the factory floor.*
